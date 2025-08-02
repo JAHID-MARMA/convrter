@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f172a">
+  <title>Universal File Converter</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📄 Universal File Converter</h1>
+  <input type="file" id="fileInput" multiple />
+  <select id="conversionType">
+    <option value="docx-to-pdf">DOCX to PDF</option>
+    <option value="pdf-to-docx">PDF to DOCX</option>
+    <option value="image-to-pdf">Image to PDF</option>
+    <option value="split-pdf">Split PDF</option>
+    <option value="merge-pdf">Merge PDF</option>
+    <option value="docx-to-pptx">DOCX to PPTX</option>
+    <option value="pptx-to-docx">PPTX to DOCX</option>
+    <option value="pptx-to-pdf">PPTX to PDF</option>
+    <option value="pdf-to-pptx">PDF to PPTX</option>
+  </select>
+  <button onclick="convertFiles()">Convert</button>
+  <div id="output"></div>
+  <script src="app.js"></script>
+</body>
+</html>
